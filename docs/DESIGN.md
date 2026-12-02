@@ -147,9 +147,9 @@ match draws only when the sim advanced. Check with `?fps`.
 
 ## 7. FlashGames mode
 
-FlashGames (`josephjackman.com/games/flashgames/`) is a daily 15-minute speedrun that rotates through the owner's
-single-player games: each day (midnight US Central) the server picks a game, a seed and 2–3 of its modifiers, and
-everyone plays the same run. The contract is `docs/PROTOCOL.md` in the FlashGames repo
+FlashGames (`josephjackman.com/games/flashgames/`) is a daily speedrun that rotates through the owner's
+single-player games: each day (midnight US Central) has a 15-minute run and a 5-minute run, each with its own game,
+seed and 2–3 modifiers, and everyone plays the same runs. The contract is `docs/PROTOCOL.md` in the FlashGames repo
 (`roamingjackmans-pixel/flashgames`); Smash Your Bros's side is D27.
 
 - **Boot.** `src/flash/flash-run.js` (the SDK, copied unchanged with its `.d.ts`) is imported first by `main.ts`
@@ -176,7 +176,7 @@ everyone plays the same run. The contract is `docs/PROTOCOL.md` in the FlashGame
   `maxScore` (the server's sanity cap) is 2,000,000.
 - **HUD.** A DOM layer `#flash` outside `#ui` (anything in `#ui` counts as a menu, and menus swallow pad buttons):
   score and detail top left, the day's modifiers top right (with their text for the first seconds), the cards.
-  Both corners step down during the camera fight, out of its HP bar. No 15-minute timer (FlashGames shows it).
+  Both corners step down during the camera fight, out of its HP bar. No run timer (FlashGames shows it).
 - **Modifiers** (ids are stable: old days' plans refer to them). The sim ones are `MOD_IDS` appended after the
   lobby's, so nothing else moves:
 

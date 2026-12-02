@@ -80,7 +80,7 @@ shows every pose and move of a fighter with hitboxes; `?slot=2` uses a second of
 
 Opened with `?flash=<code>` (as josephjackman.com/games/flashgames/ does in an iframe), the game skips every menu
 and the save and plays the day's seeded Classic ladder solo against CPUs with 2–3 crazy modifiers, until a round is
-lost or the 15 minutes run out. `public/flash.json` describes it to FlashGames. How it works, the modifiers and the
+lost or the run's time (15 or 5 minutes) runs out. `public/flash.json` describes it to FlashGames. How it works, the modifiers and the
 scoring: `docs/DESIGN.md` §7 (D27). Try one with a code from the FlashGames repo's
 `node sdk/make-flash-url.mjs moon,bighead 12345 120`.
 

@@ -1,7 +1,7 @@
 // FlashGames mode (D27, docs/DESIGN.md §7): opened with ?flash=…, the game skips every menu and the save and plays
-// the day's seeded Classic ladder solo against CPUs, with the day's modifiers, until a round is lost or the 15
-// minutes are up. The rules and the score are in ./rules.ts; this file runs the matches, reads the controls and
-// draws the corner HUD and the cards between fights. Nothing here touches the profile, tasks, stats or the server.
+// the day's seeded Classic ladder solo against CPUs, with the day's modifiers, until a round is lost or the run's
+// time (15 or 5 minutes) is up. The rules and the score are in ./rules.ts; this file runs the matches, reads the
+// controls and draws the corner HUD and the cards between fights. Nothing here touches the profile, tasks, stats or the server.
 import './flash.css';
 import { audio } from '../audio/audio';
 import { lastInputKind, padLayout, readDevice, readPad, type Device } from '../game/input';
